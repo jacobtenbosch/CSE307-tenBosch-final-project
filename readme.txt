@@ -120,28 +120,34 @@ folder. Internet access is needed for this step only.
   If your HBPLUS is elsewhere, setting that variable or copying the executable
   to ~/hbplus_build/hbplus is all that is needed.
 
-  Getting HBPLUS if it is not installed (needs internet and a C compiler):
-  The authors' page
-      https://www.ebi.ac.uk/thornton-srv/software/HBPLUS/install.html
-  links to co-author Roman Laskowski's download site
+  HOW TO DOWNLOAD AND INSTALL THE HBPLUS PROGRAM (if it is not installed)
+  Download site, run by HBPLUS co-author Roman Laskowski:
       https://github.com/RomanLas/HBPLUS
-  The program's own manual says it is for academic users who have signed the
-  authors' confidentiality agreement (confid.txt in the source folder).
-  macOS / Linux: download hbplus.tar.gz from that site, then, in the folder
-  where you saved it:
+
+  macOS / Linux (needs internet and a C compiler). Type these in a terminal, in
+  any folder where you want to keep HBPLUS:
+        curl -L -O https://github.com/RomanLas/HBPLUS/raw/0bd4df6aab49054322c23c4dcfcc07075a84bc05/hbplus.tar.gz
         tar -xzf hbplus.tar.gz
         cd hbplus
         make
         export HBPLUS_EXE="$PWD/hbplus"
-  and run runProject.py from the same terminal. If make fails, the authors give:
+  Then, in the same terminal, go to this repository's folder and run
+  python runProject.py . (A new terminal needs the export line again, with the
+  full path of the hbplus program.)
+  If make fails, the authors give these two commands instead:
         gcc -c *.c
         gcc -o hbplus hbp_gen.o hbp_inpdb.o hbp_findh.o hbp_hhb.o hbp_qnh.o hbp_main.o -lm
-  Windows: the same site has winhbplus.zip with a compiled hbplus.exe (not
-  tested here).
-  Tested on macOS: the source files in that download (commit 0bd4df6, June 2026)
-  are identical to those used for this project and build with "make". The
-  authors' page calls it version 3.06; the program built from these files
-  reports itself as version 3.2.
+
+  Windows (not tested here): download
+      https://github.com/RomanLas/HBPLUS/raw/0bd4df6aab49054322c23c4dcfcc07075a84bc05/winhbplus.zip
+  extract it, and set HBPLUS_EXE to the full path of the extracted hbplus.exe.
+
+  Terms: the program's manual says it is for academic users who have signed the
+  authors' confidentiality agreement (confid.txt in the downloaded folder).
+  Tested on macOS: the source files in this download are identical to those used
+  for this project. The authors' web page calls it version 3.06; the program
+  built from these files reports itself as version 3.2.
+
 
 3.3 PyMOL is optional. If it is found (PYMOL_EXE, "pymol" on the PATH, or the
 standard macOS application) an extra PyMOL rendering of three Figure 6 panels is
