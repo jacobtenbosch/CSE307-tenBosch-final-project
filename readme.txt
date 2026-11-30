@@ -120,6 +120,29 @@ folder. Internet access is needed for this step only.
   If your HBPLUS is elsewhere, setting that variable or copying the executable
   to ~/hbplus_build/hbplus is all that is needed.
 
+  Getting HBPLUS if it is not installed (needs internet and a C compiler):
+  The authors' page
+      https://www.ebi.ac.uk/thornton-srv/software/HBPLUS/install.html
+  links to co-author Roman Laskowski's download site
+      https://github.com/RomanLas/HBPLUS
+  The program's own manual says it is for academic users who have signed the
+  authors' confidentiality agreement (confid.txt in the source folder).
+  macOS / Linux: download hbplus.tar.gz from that site, then, in the folder
+  where you saved it:
+        tar -xzf hbplus.tar.gz
+        cd hbplus
+        make
+        export HBPLUS_EXE="$PWD/hbplus"
+  and run runProject.py from the same terminal. If make fails, the authors give:
+        gcc -c *.c
+        gcc -o hbplus hbp_gen.o hbp_inpdb.o hbp_findh.o hbp_hhb.o hbp_qnh.o hbp_main.o -lm
+  Windows: the same site has winhbplus.zip with a compiled hbplus.exe (not
+  tested here).
+  Tested on macOS: the source files in that download (commit 0bd4df6, June 2026)
+  are identical to those used for this project and build with "make". The
+  authors' page calls it version 3.06; the program built from these files
+  reports itself as version 3.2.
+
 3.3 PyMOL is optional. If it is found (PYMOL_EXE, "pymol" on the PATH, or the
 standard macOS application) an extra PyMOL rendering of three Figure 6 panels is
 made; otherwise that step is skipped with a message. The required Figure 6
@@ -791,5 +814,5 @@ replaces 1jel (superseded). 3hfl and 1a2k are obsolete at RCSB but kept as cited
   Voronoi code were used instead.
 * Results were produced on macOS (Apple M1 Pro). Other platforms or HBPLUS builds
   might differ slightly in the last digits.
-* Code in code/ was written with the help of large language models.
+* Code in this project was written with help from Claude Code.
 ================================================================================
