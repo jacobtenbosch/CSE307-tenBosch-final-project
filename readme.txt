@@ -133,8 +133,9 @@ From the folder that contains code/ and data/, with the environment active:
 
         python runProject.py
 
-No arguments, no prompts, no internet. Runtime: about 5-6 minutes on an Apple
-M1 Pro (the slowest step builds reference volumes from 364 monomers, 2-3 min).
+No arguments, no prompts, no internet. Runtime: about 6-7 minutes on an Apple
+M1 Pro, and up to about 12 minutes when the computer is busy (the slowest step
+builds reference volumes from 364 monomers).
 Expected screen output (times vary):
 
         preflight ok: Python 3.14.6, 72 complexes, 365 listed monomers, HBPLUS found (hbplus)
