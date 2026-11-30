@@ -1,0 +1,73 @@
+PDB Code,description,type
+2ptc,Trypsin-PTI,protease-inhibitor
+1avw,Trypsin-soybean inhibitor,protease-inhibitor
+1mct,Trypsin-bitter gourd inhibitor,protease-inhibitor
+3tpi,Trypsinogen-PTI,protease-inhibitor
+1tgs,Trypsinogen-PSTI,protease-inhibitor
+1cho,Chymotrypsin-ovomucoid,protease-inhibitor
+1acb,Chymotrypsin-eglin C,protease-inhibitor
+1cbw,Chymotrypsin-PTI,protease-inhibitor
+1ppf,Elastase-ovomucoid,protease-inhibitor
+1fle,Elastase-elafin,protease-inhibitor
+2kai,Kallikrein-PTI,protease-inhibitor
+1hia,Kallikrein-hirustatin,protease-inhibitor
+3sgb,S. griseus protease B-ovomucoid,protease-inhibitor
+1mkw,Thrombin-prethrombin 2,protease-inhibitor
+1cse,Subtilisin-eglin C,protease-inhibitor
+2sic,Subtilisin-SSI,protease-inhibitor
+2sni,Subtilisin-CI2,protease-inhibitor
+1stf,Papain-stefin,protease-inhibitor
+4cpa,Carboxypeptidase A-inhibitor,protease-inhibitor
+1bth,Thrombin E192Q-PTI,large
+4htc,Thrombin-hirudin,large
+1tbq,Thrombin-rhodniin,large
+1toc,Thrombin-ornithodorin,large
+1dan,Factor VIIa-soluble tissue factor,large
+1vfb,Fv D1.3-lysozyme,antibody-antigen
+1mlc,Fab D44.1-lysozyme,antibody-antigen
+1jhl,Fv D11.15-lysozyme,antibody-antigen
+3hfl,Fab HyHEL5-lysozyme,antibody-antigen
+3hfm,Fab HyHEL10-lysozyme,antibody-antigen
+1fbi,Fab 9.13.7-lysozyme,antibody-antigen
+1mel,Camel H chain-lysozyme,antibody-antigen
+2jel,Fab Jel42-HPr,antibody-antigen
+1nsn,Fab N10-staph. nuclease,antibody-antigen
+1osp,Fab-Borrelia OspA,antibody-antigen
+1nca,Fab NC41-flu neuraminidase,antibody-antigen
+1nmb,Fab NC10-flu neuraminidase,antibody-antigen
+1dvf,Fv D1.3-Fv E5.2,antibody-antigen
+1iai,Fab 730.1.4-Fab 409.5.3,antibody-antigen
+1nfd,Fab H57-N15 T cell receptor,antibody-antigen
+1kb5,Fab Desire-1-TCR Fv domain,antibody-antigen
+1ao7,T cell receptor-HLA-A2/peptide,antibody-antigen
+1brs,Barnase-barstar,enzyme complexes
+1dfj,RNase A-RNase inhibitor,enzyme complexes
+1dhk,alpha-Amylase-bean inhibitor,enzyme complexes
+1fss,Acetylcholinesterase-fasciculin,enzyme complexes
+1gla,Glycerol kinase-Factor IIIGlc,enzyme complexes
+1udi,Uracil-DNA glycosylase-inhibitor,enzyme complexes
+1ydr,Protein kinase A-inhibitor,enzyme complexes
+2pcc,Cytochrome c peroxidase-cytochrome c,enzyme complexes
+1tx4,Rho-RhoGAP,G-proteins
+1gua,Rap1A-cRaf1,G-proteins
+1a2k,Ran-NTF2,G-proteins
+1efu,EF-Tu-EF-Ts (E. coli),G-proteins
+1aip,EF-Tu-EF-Ts (T. thermophilus),G-proteins
+1gg2,Galphai1-Gbeta1gamma2,G-proteins
+1got,Transducin Galphat-Gbetagamma,G-proteins
+2trc,Gbetagamma-phosducin,G-proteins
+1agr,Galphai-RGS4,G-proteins
+1fin,CDK2-cyclin A,G-proteins
+1a0o,CheA-CheY,G-proteins
+1fc2,Protein A-Fc fragment,misc
+1igc,Protein G-Fab MOPC21,misc
+1ak4,Cyclophilin-HIV capsid,misc
+1efn,Fyn SH3 domain-HIV Nef,misc
+1atn,Actin-DNase I,misc
+2btf,Actin-profilin,misc
+1dkg,GrpE-DnaK,misc
+1ebp,Erythropoietin receptor-peptide,misc
+1hwg,hGH receptor-human growth hormone,misc
+1seb,HLA-DR1-enterotoxin B,misc
+1tco,FKBP12-calcineurin,misc
+1ycs,p53-53BP2,misc

@@ -1,0 +1,7 @@
+class,radius_A,source
+O,1.40,Lo Conte et al. 1999 Methods (oxygen)
+N_trig,1.65,Lo Conte et al. 1999 Methods (trigonal nitrogen)
+N_tet,1.50,Lo Conte et al. 1999 Methods (tetrahedral nitrogen)
+C_tet,1.87,Lo Conte et al. 1999 Methods (tetrahedral carbon)
+C_trig,1.76,Lo Conte et al. 1999 Methods (trigonal carbon)
+S,1.85,Lo Conte et al. 1999 Methods (sulphur)

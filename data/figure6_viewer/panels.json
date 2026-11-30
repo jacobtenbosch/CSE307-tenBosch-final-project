@@ -1,0 +1,150 @@
+{
+ "comment": "Display settings for the WebGL version of Figure 6. Colours, tube radius and carve cutoffs are those of code/fig6_*.pml; view = the 18 numbers of PyMOL get_view/set_view.",
+ "colors": {
+  "front": [
+   0.0,
+   0.68,
+   0.88
+  ],
+  "back": [
+   0.17,
+   0.65,
+   0.24
+  ],
+  "water": [
+   0.97,
+   0.33,
+   0.2
+  ],
+  "surface": [
+   0.9,
+   0.9,
+   0.9
+  ],
+  "background": [
+   1,
+   1,
+   1
+  ]
+ },
+ "tube_radius": 0.62,
+ "water_radius": 1.064,
+ "panels": [
+  {
+   "code": "1cho",
+   "title": "1CHO  α-chymotrypsin – ovomucoid third domain",
+   "structure": "raw_pdb/1cho.pdb",
+   "chain_assignment": "chain_assignments.csv",
+   "manual_png": "figure6_manual/Fig6_1cho.png",
+   "surface_carve_cutoff": 4.0,
+   "view": [
+    0.8582,
+    0.4851,
+    0.1682,
+    0.1763,
+    0.0292,
+    -0.9839,
+    -0.4822,
+    0.874,
+    -0.0605,
+    2.0918,
+    2.0627,
+    -331.0846,
+    -13.526,
+    10.2022,
+    -11.7208,
+    271.0846,
+    391.0846,
+    -10.5006
+   ],
+   "view_source": "set_view line of code/fig6_1cho.pml"
+  },
+  {
+   "code": "1dvf",
+   "title": "1DVF  Fv D1.3 – Fv E5.2 (idiotope – anti-idiotope)",
+   "structure": "raw_pdb/1dvf.pdb",
+   "chain_assignment": "chain_assignments.csv",
+   "manual_png": "figure6_manual/Fig6_1dvf.png",
+   "surface_carve_cutoff": 4.5,
+   "view": [
+    0.072,
+    0.9939,
+    -0.0839,
+    0.485,
+    -0.1084,
+    -0.8678,
+    -0.8715,
+    0.0218,
+    -0.4898,
+    2.8653,
+    -1.7953,
+    -385.7488,
+    19.9568,
+    -14.9614,
+    0.3181,
+    325.7488,
+    445.7488,
+    -9.8074
+   ],
+   "view_source": "set_view line of code/fig6_1dvf.pml"
+  },
+  {
+   "code": "1got",
+   "title": "1GOT  transducin Gtα – Gtβγ",
+   "structure": "raw_pdb/1got.pdb",
+   "chain_assignment": "chain_assignments.csv",
+   "manual_png": "figure6_manual/Fig6_1got.png",
+   "surface_carve_cutoff": 4.5,
+   "view": [
+    0.446,
+    -0.5463,
+    0.7089,
+    -0.4517,
+    -0.8212,
+    -0.3486,
+    0.7726,
+    -0.1648,
+    -0.6131,
+    -0.7959,
+    -0.4851,
+    -428.5412,
+    31.4017,
+    31.3162,
+    17.6927,
+    368.5412,
+    488.5412,
+    -11.964
+   ],
+   "view_source": "set_view line of code/fig6_1got.pml"
+  },
+  {
+   "code": "1jtg",
+   "title": "1JTG  TEM-1 β-lactamase – BLIP (substitute for the paper's *3)",
+   "structure": "figure6_viewer/1jtg.pdb",
+   "chain_assignment": "figure6_viewer/chain_assignment_1jtg.csv",
+   "manual_png": "figure6_manual/Fig6_BLIP.png",
+   "surface_carve_cutoff": 4.5,
+   "view": [
+    -0.121906,
+    -0.992384,
+    0.017661,
+    -0.986324,
+    0.119135,
+    -0.113895,
+    0.110923,
+    -0.031304,
+    -0.993336,
+    -0.158732,
+    0.270656,
+    -213.001987,
+    14.341698,
+    30.275191,
+    49.374542,
+    153.001987,
+    273.001987,
+    -20.0
+   ],
+   "view_source": "fitted to data/figure6_manual/Fig6_BLIP.png by code/fit_fig6_view.py (the .pml only says 'orient'; the panel was rotated by hand and that view was not saved)"
+  }
+ ]
+}

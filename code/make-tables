@@ -1,0 +1,11 @@
+#!/bin/bash
+# Thin wrapper so make_tables.py can be run from any folder:
+#   bash code/make-tables [--only ...]
+set -euo pipefail
+
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# the repository's venv/ if there is one, else the python3 of the active environment
+PYTHON="$DIR/../venv/bin/python3"
+[ -x "$PYTHON" ] || PYTHON="$(command -v python3)"
+
+exec "$PYTHON" "$DIR/make_tables.py" "$@"

@@ -1,0 +1,7 @@
+residue,atom,class,reason
+GLX,CD,C_trig,explicit override: GLX carboxyl/amide carbon taken as trigonal carbon
+GLX,XE1,O,explicit override: element X atom of GLX assumed oxygen (1.40 A)
+GLX,XE2,O,explicit override: element X atom of GLX assumed oxygen (1.40 A; XE2 is not known to be O)
+ASX,CG,C_trig,explicit override: ASX carboxyl/amide carbon taken as trigonal carbon
+ASX,XD1,O,explicit override: element X atom of ASX assumed oxygen (1.40 A)
+ASX,XD2,O,explicit override: element X atom of ASX assumed oxygen (1.40 A; XD2 is not known to be O)

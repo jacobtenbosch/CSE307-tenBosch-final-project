@@ -1,0 +1,76 @@
+section,paper_code,complex,paper_res,paper_B,paper_nhb,paper_nwat
+A,2ptc,Trypsin-PTI,1.9,1430,12,18
+A,1avw,Trypsin-soybean inhibitor,1.8,1740,11,12
+A,1mct,Trypsin-bitter gourd inhibitor,1.6,1520,10,13
+A,3tpi,Trypsinogen-PTI,1.9,1420,11,17
+A,1tgs,Trypsinogen-PSTI,1.8,1730,10,18
+A,1cho,Chymotrypsin-ovomucoid,1.8,1470,10,17
+A,1acb,Chymotrypsin-eglin C,2.0,1540,9,7
+A,1cbw,Chymotrypsin-PTI,2.6,1460,9,
+A,1ppf,Elastase-ovomucoid,1.8,1330,6,18
+A,1fle,Elastase-elafin,1.9,1780,9,11
+A,2kai,Kallikrein-PTI,2.5,1440,10,
+A,1hia,Kallikrein-hirustatin,2.4,1740,10,14
+A,3sgb,S. griseus protease B-ovomucoid,1.8,1280,8,16
+A,1mkw,Thrombin-prethrombin,2.3,1280,14,6
+A,1cse,Subtilisin-eglin C,1.2,1490,12,23
+A,2sic,Subtilisin-SSI,1.8,1620,10,20
+A,2sni,Subtilisin-CI2,2.1,1630,10,10
+A,1stf,Papain-stefin,2.4,1790,5,13
+A,4cpa,Carboxypeptidase A-inhibitor,2.5,1360,5,
+B,1bth,Thrombin E192Q-PTI,2.3,2380,13,5
+B,4htc,Thrombin-hirudin,2.3,3350,16,38
+B,1tbq,Thrombin-rhodniin,3.1,3510,12,
+B,1toc,Thrombin-ornithodorin,3.1,3510,15,
+B,1dan,Factor VIIA-soluble tissue factor,2.0,3770,23,28
+C,1vfb,Fv D1.3-lysozyme,1.8,1400,9,28
+C,1mlc,Fab D44.1- lysozyme,2.1,1410,5,7
+C,1jhl,Fv D11.15-lysozyme,2.4,1260,5,
+C,3hfl,Fab Hy-HEL5-lysozyme,2.7,1730,11,
+C,3hfm,Fab Hy-HEL10-lysozyme,3.0,1610,11,
+C,1fbi,Fab 9.13.7-lysozyme,3.0,1720,12,
+C,1mel,Camel H chain-lysozyme,2.5,1710,8,
+C,1jel,Fab Jel42-HPR,2.8,1360,5,
+C,1nsn,Fab N10-Staph. nuclease,2.9,1800,4,
+C,1osp,Fab-Borrelia OSP-A,2.0,1500,7,27
+C,1nca,Fab NC41-flu neuraminidase,2.5,1960,12,
+C,1nmb,Fab NC10-flu neuraminidase,2.5,1500,9,
+C,*1,Fab BH151-flu hemagglutinin X31,2.8,1550,5,
+C,*2,Fab HC45-flu hemagglutinin X31,2.8,1850,4,
+C,1dvf,Fv D1.3-Fv E5.2,1.9,1680,10,15
+C,1iai,Fab 730.1.4-Fab 409.5.3,2.9,1900,6,
+C,1nfd,Fab H57-N15 T cell receptor,2.8,1710,8,
+C,1kb5,Fab Désiré-1-TCR Fv domain,2.5,2340,15,
+C,1ao7,T cell receptor-HLA-A2/peptide,2.6,1990,15,
+D,*3,β-Lactamase-BLIP,1.7,2560,11,31
+D,1brs,Barnase-barstar,2.0,1570,13,32
+D,1dfj,RNase A-RNase inhibitor,2.5,2600,7,
+D,1dhk,α-Amylase-bean inhibitor,1.9,3080,12,37
+D,1fss,Acetylcholinesterase-fasciculin,3.0,1970,7,
+D,1gla,Glycerol kinase-Factor IIIGlc,2.6,1300,4,
+D,1udi,Uracil-DNA glycosylase-inhibitor,2.7,2020,11,
+D,1ydr,Protein kinase A-inhibitor,2.2,2000,14,6
+D,2pcc,Cytochrome peroxydase-cytochrome c,2.3,1170,1,15
+E,1tx4,Rho-Rho GAP,1.6,2280,14,50
+E,1gua,Rap1A-cRaf1,2.0,1310,12,7
+E,1a2k,Ran-NFT2,2.5,1590,10,
+E,1efu,EFtu-EFts. E. coli,2.5,3660,11,
+E,1aip,EFtu-EFts. T. thermophilus,3.0,2940,9,
+E,1gg2,Giα1-Giβ1γ2,2.4,2360,13,10
+E,1got,Transducin Gtα-Gtβγ,2.0,2500,18,36
+E,2trc,Gtβγ-phosducin,2.4,4660,34,26
+E,1agr,Giα-RGS4,2.8,1650,13,
+E,1fin,CDK2-cyclin A,2.3,3400,17,18
+E,1a0b,CheA-Che Y,2.9,1140,5,
+F,1fc2,Protein A-Fc fragment,2.8,1300,2,
+F,1igc,Protein G-Fab MOPC21,2.6,1350,14,
+F,1ak4,Cyclophilin-HIV capsid,2.4,1170,8,3
+F,1efn,Fyn SH3 domain-HIV Nef,2.5,1260,7,
+F,1atn,Actin-DNase I,2.8,1780,8,
+F,2btf,Actin-profilin,2.5,2090,11,
+F,1dkg,Grep E-DNA K,2.8,1980,4,
+F,1ebp,Erythropoietin receptor-peptide,2.8,1940,13,
+F,1hwg,HGH receptor-human growth hormone,2.5,4200,11,
+F,1seb,HLA DR1-enterotoxin B,2.7,1340,8,
+F,1tco,FKBP12-Calcineurin,2.5,2470,8,
+F,1ycs,p53-53BP2,2.2,1500,7,8

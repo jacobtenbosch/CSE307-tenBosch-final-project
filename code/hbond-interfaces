@@ -1,0 +1,11 @@
+#!/bin/bash
+# Thin wrapper so hbond_interface.py can be run from any folder:
+#   bash code/hbond-interfaces [--only 1cho 2ptc] [--hbplus /path/to/hbplus]
+set -euo pipefail
+
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# the repository's venv/ if there is one, else the python3 of the active environment
+PYTHON="$DIR/../venv/bin/python3"
+[ -x "$PYTHON" ] || PYTHON="$(command -v python3)"
+
+exec "$PYTHON" "$DIR/hbond_interface.py" "$@"

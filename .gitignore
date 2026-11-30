@@ -1,0 +1,15 @@
+# everything runProject.py generates (only the empty-folder marker is committed)
+outputs/*
+!outputs/.gitkeep
+# Python and system files
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+# HBPLUS is licensed software: never commit the program or its files
+hbplus
+hbplus.exe
+*.hb2
+hbdebug.dat
+# uncompressed monomer files (the .pdb.gz versions are the committed ones)
+data/vo_monomers/*.pdb

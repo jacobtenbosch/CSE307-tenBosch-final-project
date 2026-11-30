@@ -1,0 +1,21 @@
+section,paper_code,complex,paper_B,type_of_change
+A. Large protease complexes,1bth,Thrombin E192Q-PTI,2380,Enzyme: large loops movements. PTI: no change.
+A. Large protease complexes,4htc,Thrombin-hirudin,3350,Enzyme: no change. Hirudin: C-terminal tail becomes ordered.
+A. Large protease complexes,1tbq,Thrombin-rhodniin,3510,Enzyme: no change. Rhodniin has two domains with a flexible linker.
+A. Large protease complexes,1toc,Thrombin-ornithodorin,3510,Enzyme: no change. Ornithodorin has two domains with a flexible linker.
+A. Large protease complexes,1dan,Factor VIIA-soluble tissue factor,3770,Factor VIIA is an extended molecule made of five domains that wrap around Tissue Factor. Tissue factor: no change.
+B. Antibody-antigen complexes,1kb5,Fab Désiré-1-TCR Fv domain,2340,No structure of free components.
+C. Others,*3,β-Lactamase-BLIP,2560,Enzyme: no change. BLIP: bending of saddle-shaped inhibitor.
+C. Others,1dfj,RNase A-RNase inhibitor,2600,Enzyme: no change. Horseshoe shaped inhibitor opens up to fit the enzyme in.
+C. Others,1dhk,α-Amylase-bean inhibitor,3080,Enzyme: large loop movements. No free inhibitor structure.
+C. Others,1udi,U-DNA glycosylase-inhibitor,2020,Enzyme: no change. No free inhibitor structure.
+C. Others,1tx4,Rho-Rho GAP,2280,Rho: loop becomes ordered. Rho GAP: a 10 residue loop becomes ordered.
+C. Others,1efu,"EFtu-EFts, E. coli",3660,"EFtu: domains and loops move, a α-helix refolds. No free EFts structure."
+C. Others,1aip,"EFtu-EFts, T. thermophilus",2940,"EFtu: domains move, a α-helix and loops shift. EFts: N-terminal residues become ordered."
+C. Others,1gg2,Giα1-Giβ1γ2,2360,"Gα: a α-helix rotates, loops move; N- and C-terminal residues become ordered or refold. No free Gβγ structure."
+C. Others,1got,Transducin Gtα-Gtβγ,2500,See the text.
+C. Others,2trc,Gtβγ-phosducin,4660,"Gβγ: loops move. Phosducin is an extended molecule that wraps around Gβγ."
+C. Others,1fin,CDK2-cyclin A,3400,"Kinase: domains move, a α-helix rotates, a loop moves. No free cyclin structure."
+C. Others,2btf,Actin-profilin,2090,Actin: domain rotation relative to actin-DNase complex. Profilin: no change.
+C. Others,1hwg,HGH receptor-HGH,4200,Receptor dimerizes. Large helix movements in HGH.
+C. Others,1tco,FKBP12-Calcineurin,2470,No change in FKBP12. No structure of free calcineurin.

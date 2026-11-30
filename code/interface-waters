@@ -1,0 +1,11 @@
+#!/bin/bash
+# Thin wrapper so interface_waters.py can be run from any folder:
+#   bash code/interface-waters [--only 1cho 2ptc]
+set -euo pipefail
+
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# the repository's venv/ if there is one, else the python3 of the active environment
+PYTHON="$DIR/../venv/bin/python3"
+[ -x "$PYTHON" ] || PYTHON="$(command -v python3)"
+
+exec "$PYTHON" "$DIR/interface_waters.py" "$@"

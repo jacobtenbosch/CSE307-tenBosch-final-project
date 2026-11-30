@@ -1,0 +1,8 @@
+surface_a,surface_b,paper_distance_pct,note
+complexes_surface,complexes_interface,2.6,Figure 4; formula f^2 = (1/19) sum_i (f_i - f_i')^2 over 20 residue types (Table 4)
+complexes_surface,oligomers_surface,1.2,Figure 4 ("background value")
+complexes_interface,oligomers_interface,1.9,Figure 4
+oligomers_surface,oligomers_interface,3.7,Figure 4
+oligomers_surface,oligomers_interior,3.9,Figure 4 and text
+oligomers_interface,oligomers_interior,1.3,Figure 4
+complexes_interface,oligomers_interior,2.6,Figure 4

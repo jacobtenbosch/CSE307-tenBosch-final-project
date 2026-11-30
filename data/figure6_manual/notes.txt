@@ -1,0 +1,4 @@
+<Fig6_1cho>.png: 1CHO
+<Fig6_1dvf>.png: 1DVF
+<Fig6_BLIP>.png: <1JTG>
+<Fig6_1got>.png: 1GOT

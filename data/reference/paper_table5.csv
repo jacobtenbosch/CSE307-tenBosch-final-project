@@ -1,0 +1,14 @@
+table,category,paper_fraction
+5A,main-chain/main-chain,0.24
+5A,main-chain/side-chain,0.4
+5A,side-chain/side-chain,0.36
+5A,neutral,0.7
+5A,charged,0.3
+5A,salt bridge,0.13
+5B,main-chain N,0.18
+5B,main-chain O,0.26
+5B,"side-chain N+ (Arg, Lys)",0.17
+5B,"side-chain O- (Asp, Glu)",0.14
+5B,"amide (Asn, Gln)",0.09
+5B,"OH (Ser, Thr, Tyr)",0.13
+5B,"others (His, Trp, Cys)",0.03

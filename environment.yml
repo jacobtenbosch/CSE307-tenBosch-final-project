@@ -1,0 +1,15 @@
+# Conda environment (optional alternative to venv + requirements.txt):
+#     conda env create -f environment.yml
+#     conda activate bioe307-ppi
+# freesasa is compiled during installation; c-compiler provides the compiler on macOS and Linux.
+# On Windows it still needs the Microsoft C++ Build Tools to be installed.
+name: bioe307-ppi
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.14.6
+  - c-compiler
+  - pip
+  - pip:
+      - -r requirements.txt

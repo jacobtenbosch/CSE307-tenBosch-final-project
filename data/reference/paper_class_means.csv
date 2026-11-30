@@ -1,0 +1,8 @@
+class,paper_mean,paper_sd,includes_gift_complexes,exact_check
+protease-inhibitor,9.5,2.3,no,yes
+large-protease,15.8,4.3,no,yes
+antibody-antigen,8.5,3.5,yes,no
+enzyme,8.9,4.4,yes,no
+g-protein-signal,14.2,7.5,no,yes
+miscellaneous,8.4,3.4,no,yes
+all,10.1,4.8,yes,no

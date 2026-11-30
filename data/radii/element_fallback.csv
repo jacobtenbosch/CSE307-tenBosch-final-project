@@ -1,0 +1,20 @@
+element,radius_A,source
+C,1.76,Lo Conte et al. 1999 trigonal carbon (hybridization unknown for fallback atoms)
+N,1.65,Lo Conte et al. 1999 trigonal nitrogen (hybridization unknown for fallback atoms)
+O,1.40,Lo Conte et al. 1999 oxygen
+S,1.85,Lo Conte et al. 1999 sulphur
+SE,1.90,FreeSASA 2.2.1 classifier.c symbol_radius (not given in the paper)
+P,1.80,FreeSASA 2.2.1 classifier.c symbol_radius (not given in the paper)
+CA,2.31,FreeSASA 2.2.1 classifier.c symbol_radius (not given in the paper)
+ZN,1.39,FreeSASA 2.2.1 classifier.c symbol_radius (not given in the paper)
+F,1.47,FreeSASA 2.2.1 classifier.c symbol_radius (not given in the paper)
+GD,1.69,FreeSASA 2.2.1 classifier.c symbol_radius (not given in the paper)
+MG,1.73,FreeSASA 2.2.1 classifier.c symbol_radius (not given in the paper)
+FE,1.26,FreeSASA 2.2.1 classifier.c symbol_radius (not given in the paper)
+CL,1.75,FreeSASA 2.2.1 classifier.c symbol_radius (not given in the paper)
+HG,1.55,FreeSASA 2.2.1 classifier.c symbol_radius (not given in the paper)
+AL,1.84,FreeSASA 2.2.1 classifier.c symbol_radius (not given in the paper)
+AS,1.85,FreeSASA 2.2.1 classifier.c symbol_radius (not given in the paper)
+MN,1.19,FreeSASA 2.2.1 classifier.c symbol_radius (not given in the paper)
+PB,2.02,FreeSASA 2.2.1 classifier.c symbol_radius (not given in the paper)
+SR,2.49,FreeSASA 2.2.1 classifier.c symbol_radius (not given in the paper)

@@ -1,0 +1,11 @@
+#!/bin/bash
+# Thin wrapper so fetch_structures.py can be run without typing "python" or
+# activating the venv yourself: bash code/fetch-structures --input mycodes.csv
+set -euo pipefail
+
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# the repository's venv/ if there is one, else the python3 of the active environment
+PYTHON="$DIR/../venv/bin/python3"
+[ -x "$PYTHON" ] || PYTHON="$(command -v python3)"
+
+exec "$PYTHON" "$DIR/fetch_structures.py" "$@"
